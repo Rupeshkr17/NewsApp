@@ -1,0 +1,97 @@
+{
+    "status": "ok",
+    "totalResults": 8,
+    "articles": [
+        {
+            "source": {
+                "id": "fox-sports",
+                "name": "Fox Sports"
+            },
+            "author": "Deesha Thosar",
+            "title": "This month will decide the direction of the Red Sox season",
+            "description": "With just two months left before the July 31 trade deadline, the Red Sox are in danger of their season falling apart if they don’t figure it out soon.",
+            "url": "https://www.foxsports.com/stories/mlb/column-month-will-decide-direction-red-sox-season",
+            "urlToImage": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2025/06/1408/814/buehler1.jpg?ve=1&tl=1",
+            "publishedAt": "2025-06-07T18:05:56Z",
+            "content": "NEW YORK Asked to characterize the first couple months of his clubs season, Red Sox manager Alex Cora looked down and repeated two barely-audible words. \r\n\"Not great,\" Cora said in his pregame press … [+5738 chars]"
+        },
+        {
+            "source": {
+                "id": "cbs-news",
+                "name": "CBS News"
+            },
+            "author": "Lucia I Suarez Sang",
+            "title": "Simone Biles calls out former U.S swimmer Riley Gaines over transgender athletes comments",
+            "description": "Simone Biles and Riley Gaines traded social media barbs over the latter's recent comments advocating for the exclusion of transgender athletes in women's sports.",
+            "url": "https://www.cbsnews.com/news/simone-biles-riley-gaines-trans-athletes-comments/",
+            "urlToImage": "https://assets1.cbsnewsstatic.com/hub/i/r/2025/06/07/252367c2-9452-4195-a0a9-ed7144c24506/thumbnail/1200x630/0154e4ee01ec15840abed4289758222f/simone-riley-getty.png?v=8e774d26301ae5e7a27489083c0cf8b6",
+            "publishedAt": "2025-06-07T16:24:49+00:00",
+            "content": "Simone Biles took aim at former U.S. NCAA swimmer turned conservative pundit Riley Gaines on Friday over the latter's recent comments advocating for the exclusion of transgender athletes in women's s… [+2721 chars]"
+        },
+        {
+            "source": {
+                "id": "breitbart-news",
+                "name": "Breitbart News"
+            },
+            "author": "Hannah Knudsen",
+            "title": "Exclusive — Breitbart's Matthew Boyle: Trump Will Come out on Top in Elon Musk Feud with Focus on Trade Agenda",
+            "description": "President Donald Trump will come out on top when it comes to the feud with Elon Musk, the latter of whom has a fundamental issue with the commander-in-chief's position on tariffs.",
+            "url": "https://www.breitbart.com/politics/2025/06/07/exclusive-breitbarts-matthew-boyle-trump-will-come-out-on-top-in-elon-musk-feud-with-focus-on-trade-agenda/",
+            "urlToImage": "https://media.breitbart.com/media/2025/06/GettyImages-2215534561-640x335.png",
+            "publishedAt": "2025-06-07T16:05:14Z",
+            "content": "President Donald Trump will come out on top when it comes to the feud with Elon Musk, who has a fundamental issue with the commander-in-chief’s position on tariffs. However, Trump is “committed to hi… [+4232 chars]"
+        },
+        {
+            "source": {
+                "id": "bloomberg",
+                "name": "Bloomberg"
+            },
+            "author": "Felix Tam",
+            "title": "China Approves Some Exports of Rare Earths Ahead of US Talks",
+            "description": "Beijing says it granted approval to some applications for the export of rare earths, a move that could ease tensions before trade negotiations between the US and China next week.",
+            "url": "https://www.bloomberg.com/news/articles/2025-06-07/china-approves-some-exports-of-rare-earths-ahead-of-us-talks-mbmdb9up",
+            "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i7Y_sLISopZ0/v1/1200x800.jpg",
+            "publishedAt": "2025-06-07T15:04:25+00:00",
+            "content": "Beijing says it granted approval to some applications for the export of rare earths, a move that could ease tensions before trade negotiations between the US and China next week. \r\nThe Chinese commer… [+318 chars]"
+        },
+        {
+            "source": {
+                "id": "bloomberg",
+                "name": "Bloomberg"
+            },
+            "author": "Jess Menton",
+            "title": "Traders Scour for ‘Elusive’ Catalyst to Push S&P 500 to Record",
+            "description": "For stock traders there’s little to fear at the moment. Corporate America keeps churning out solid earnings. The chances of a recession aren’t blaring. And President Donald Trump’s tariff policy is expected to become more clear before long.",
+            "url": "https://www.bloomberg.com/news/articles/2025-06-07/traders-scour-for-elusive-catalyst-to-push-s-p-500-to-record",
+            "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iV2Uq.OO_VVc/v0/1200x800.jpg",
+            "publishedAt": "2025-06-07T12:00:00+00:00",
+            "content": "For stock traders theres little to fear at the moment. Corporate America keeps churning out solid earnings. The chances of a recession arent blaring. And President Donald Trumps tariff policy is expe… [+69 chars]"
+        },
+        {
+            "source": {
+                "id": "the-hill",
+                "name": "The Hill"
+            },
+            "author": "Ashleigh Fields",
+            "title": "Hedge fund CEO Ken Griffin knocks Trump administration on economy",
+            "description": "Citadel founder Ken Griffin knocked the Trump administration for a series of moves he said would undoubtedly cause stagflation.  Griffin, who’s notably criticized the president’s trade policies, slammed the White House for promoting tax reductions amidst a fi…",
+            "url": "https://thehill.com/business/5338059-ken-griffin-trump-tariffs-economy/",
+            "urlToImage": "https://thehill.com/wp-content/uploads/sites/2/2023/04/Citadel-Ken-Griffin.png?w=1280",
+            "publishedAt": "2025-06-06T23:30:24Z",
+            "content": "Skip to content\r\nCitadel founder Ken Griffin knocked the Trump administration for a series of moves he said would undoubtedly cause stagflation. \r\nGriffin, who’s notably criticized the president’s tr… [+1369 chars]"
+        },
+        {
+            "source": {
+                "id": "crypto-coins-news",
+                "name": "Crypto Coins News"
+            },
+            "author": null,
+            "title": "Ethereum ETF Investors: Full List of Institutional ETH Fund Holders in 13F Filings",
+            "description": "Ethereum exchange-traded funds (ETH ETFs) see widespread institutional adoption, despite Grayscale's downward pressure causes an outflow.",
+            "url": "https://www.ccn.com/news/crypto/ethereum-etf-holders-list-eth-investors-sec-13f-filing/",
+            "urlToImage": "https://www.ccn.com/wp-content/uploads/2024/09/ethereum-etf-investors-full-list-of-institutional-eth-fund-holders-in-13f-filings-1.webp",
+            "publishedAt": "2025-06-06T13:36:58Z",
+            "content": "Key Takeaways\r\n<ul><li>Ethereum exchange-traded funds have been approved this year after the Bitcoin ones.</li><li>ETH ETF inflows total $3.30 billion, with Grayscale’s outflows placing downward pres… [+1679 chars]"
+        }
+    ]
+}
