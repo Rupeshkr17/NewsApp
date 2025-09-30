@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/NewsApp/static/css/main.dc4d6ff2.css",
+    "main.js": "/NewsApp/static/js/main.30a87d72.js",
+    "static/js/488.c8af2fad.chunk.js": "/NewsApp/static/js/488.c8af2fad.chunk.js",
+    "index.html": "/NewsApp/index.html",
+    "main.dc4d6ff2.css.map": "/NewsApp/static/css/main.dc4d6ff2.css.map",
+    "main.30a87d72.js.map": "/NewsApp/static/js/main.30a87d72.js.map",
+    "488.c8af2fad.chunk.js.map": "/NewsApp/static/js/488.c8af2fad.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dc4d6ff2.css",
+    "static/js/main.30a87d72.js"
+  ]
+}
