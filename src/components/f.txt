@@ -1,0 +1,5 @@
+"homepage": "https://Rupeshkr17.github.io/NewsApp",
+
+
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build",

@@ -1,15 +1,14 @@
-// import logo from './logo.svg';
 import './App.css';
 import React, { useState } from 'react';
 import NavBar from './components/NavBar';
 import News from './components/News';
-import { BrowserRouter as Router,Routes, Route} from "react-router-dom";
+import {
+  BrowserRouter as Router,Routes, Route} from "react-router-dom";
 import LoadingBar from 'react-top-loading-bar'
 
 const App = () => {
   const pageSize=9;
   const apiKey=process.env.REACT_APP_NEWS_API;
-  
   const [progress, setProgress] = useState(0);
 
   return (
@@ -21,7 +20,7 @@ const App = () => {
           progress={progress}
         />
         <NavBar/> 
-        <Routes>
+        <Routes basename="/Newsapp">
           <Route exact path="/" element={<News setProgress = {setProgress} apiKey={apiKey} key="default" pageSize={pageSize} country="us" category="general" />} />
           <Route exact path="/business" element={<News setProgress = {setProgress} apiKey={apiKey} key="business" pageSize={pageSize} country="us" category="business" />} />
           <Route exact path="/entertainment" element={<News setProgress = {setProgress} apiKey={apiKey} key="entertainment" pageSize={pageSize} country="us" category="entertainment" />} />
